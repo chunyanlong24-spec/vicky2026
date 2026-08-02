@@ -1924,6 +1924,17 @@
       return chunks;
     }
 
+    function withEnglishPlaybackTimeout(promise, ms, onTimeout) {
+      let timeoutId = null;
+      const timeout = new Promise(resolve => {
+        timeoutId = setTimeout(() => {
+          onTimeout?.();
+          resolve("failed");
+        }, ms);
+      });
+      return Promise.race([promise, timeout]).finally(() => clearTimeout(timeoutId));
+    }
+
     const ENGLISH_TTS_SOURCES = [
       {
         name: "Google",
@@ -2055,10 +2066,34 @@
       const chunks = splitEnglishAudioText(cleaned);
       if (!chunks.length) return "failed";
       setStatus("正在启动系统英文语音");
-      const systemPlayed = await playSystemEnglish(cleaned, setStatus);
+      let systemPlayed = false;
+      try {
+        systemPlayed = await withEnglishPlaybackTimeout(
+          playSystemEnglish(cleaned, setStatus),
+          Math.max(12000, cleaned.length * 120),
+          () => {
+            setStatus("系统语音无响应，正在尝试在线音频");
+            stopEnglishAudio();
+          }
+        );
+      } catch (error) {
+        systemPlayed = false;
+      }
       if (generation !== englishAudioGeneration) return "stopped";
       if (systemPlayed) return "system";
-      const onlineResult = await playOnlineEnglishAudio(chunks, generation, setStatus);
+      let onlineResult = "failed";
+      try {
+        onlineResult = await withEnglishPlaybackTimeout(
+          playOnlineEnglishAudio(chunks, generation, setStatus),
+          Math.max(18000, chunks.length * ENGLISH_TTS_SOURCES.length * 16000),
+          () => {
+            setStatus("英语音频播放超时，请先继续答题");
+            stopEnglishAudio();
+          }
+        );
+      } catch (error) {
+        onlineResult = "failed";
+      }
       if (onlineResult === "failed") setStatus("请确认浏览器允许播放声音，或换系统浏览器/Chrome/平板浏览器重试");
       return onlineResult;
     }
@@ -2346,11 +2381,24 @@
       englishAudioPlaying = true;
       button.textContent = "停止朗读";
       status.textContent = "正在加载英语音频";
-      const result = await playEnglishAudio(text, message => {
-        status.textContent = message;
-      });
-      englishAudioPlaying = false;
-      button.textContent = "重新朗读";
+      let result = "failed";
+      try {
+        result = await withEnglishPlaybackTimeout(
+          playEnglishAudio(text, message => {
+            status.textContent = message;
+          }),
+          45000,
+          () => {
+            status.textContent = "英语音频暂时无响应，请先继续答题";
+            stopEnglishAudio();
+          }
+        );
+      } catch (error) {
+        result = "failed";
+      } finally {
+        englishAudioPlaying = false;
+        button.textContent = "重新朗读";
+      }
       if (result === "online") status.textContent = "播放完成";
       if (result === "system") status.textContent = "系统语音播放完成";
       if (result === "failed") status.textContent = "请确认浏览器允许播放声音，或换系统浏览器/Chrome/平板浏览器重试";
