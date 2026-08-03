@@ -32,4 +32,8 @@ assert(html.includes("请确认浏览器允许播放声音"), "缺少用户可�
 assert(html.includes("function withEnglishPlaybackTimeout"), "缺少英语朗读超时解锁保护");
 assert(html.indexOf("          playSystemEnglish(cleaned") < html.indexOf("          playOnlineEnglishAudio(chunks"), "英语音频应先用系统语音，再用在线音频兜底");
 
+assert(html.includes("function revealEnglishAudioFallback"), "missing transcript fallback when English audio fails");
+assert(html.includes("function releaseEnglishRecoveryBlock"), "missing unblock path for English audio recovery lock");
+assert(html.includes("Transcript is shown"), "missing user-facing transcript fallback status");
+
 console.log("English audio fallback contract OK");

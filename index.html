@@ -2100,6 +2100,22 @@
       return onlineResult;
     }
 
+    function revealEnglishAudioFallback(q, message = "English audio is unavailable. Use this transcript and continue.") {
+      const text = q?.audioText || q?.revealAfterSubmit || "";
+      if (!text) return;
+      $("#answerReveal").textContent = `${message} ${text}`;
+      $("#answerReveal").classList.remove("hidden");
+    }
+
+    function releaseEnglishRecoveryBlock() {
+      const pending = questions.find(q => q.id === state.pendingRecoveryId);
+      if (pending?.subject !== "英语" && pending?.subject !== "鑻辫") return false;
+      state.pendingRecoveryId = "";
+      $("#inlinePlayer").classList.add("hidden");
+      save();
+      return true;
+    }
+
     function renderPlayer(q, targetSelector, intro) {
       const target = $(targetSelector);
       target.classList.remove("hidden");
@@ -2312,6 +2328,9 @@
     $$(".nav button, .top-actions [data-view]").forEach(btn => btn.addEventListener("click", () => switchView(btn.dataset.view)));
     $$("#startDailyBtn, #startPracticeBtn, #startPreviewBtn").forEach(btn => btn.addEventListener("click", () => {
       if (state.pendingRecoveryId) {
+        if (releaseEnglishRecoveryBlock()) {
+          $("#englishAudioStatus").textContent = "English audio block released. You can do another subject.";
+        } else {
         alert("先完成当前错题的同类变式，做对后才能继续。");
         const pending = questions.find(q => q.id === state.pendingRecoveryId);
         if (pending) {
@@ -2324,6 +2343,7 @@
           $("#nextBtn").textContent = "做对同类题后继续";
         }
         return;
+        }
       }
       if (btn.id === "startDailyBtn") {
         const dailyComplete = Object.entries(subjectTargets)
@@ -2344,9 +2364,13 @@
     }));
     $$("[data-practice-subject]").forEach(btn => btn.addEventListener("click", () => {
       if (state.pendingRecoveryId) {
+        if (releaseEnglishRecoveryBlock()) {
+          $("#englishAudioStatus").textContent = "English audio block released. You can do another subject.";
+        } else {
         alert("当前错题还没订正，先做对讲解下方的同类变式。");
         return;
       }
+        }
       const subject = btn.dataset.practiceSubject;
       const pool = questions.filter(q => q.subject === subject);
       if (pool.length) {
@@ -2405,6 +2429,10 @@
       if (result === "system") status.textContent = "系统语音播放完成";
       if (result === "failed") status.textContent = "请确认浏览器允许播放声音，或换系统浏览器/Chrome/平板浏览器重试";
       if (result === "stopped") status.textContent = "已停止";
+      if (result === "failed") {
+        status.textContent = "English audio is unavailable. Transcript is shown; you can continue or switch subjects.";
+        revealEnglishAudioFallback(q);
+      }
     });
     $("#unsteadyBtn").addEventListener("click", () => submitAnswer(true));
     $("#nextBtn").addEventListener("click", () => {

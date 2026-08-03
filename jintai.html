@@ -2098,6 +2098,22 @@
       return onlineResult;
     }
 
+    function revealEnglishAudioFallback(q, message = "英语音频暂时不可用，先看原文继续做。") {
+      const text = q?.audioText || q?.revealAfterSubmit || "";
+      if (!text) return;
+      $("#answerReveal").textContent = `${message} 原文：${text}`;
+      $("#answerReveal").classList.remove("hidden");
+    }
+
+    function releaseEnglishRecoveryBlock() {
+      const pending = questions.find(q => q.id === state.pendingRecoveryId);
+      if (pending?.subject !== "英语") return false;
+      state.pendingRecoveryId = "";
+      $("#inlinePlayer").classList.add("hidden");
+      save();
+      return true;
+    }
+
     function renderPlayer(q, targetSelector, intro) {
       const target = $(targetSelector);
       target.classList.remove("hidden");
@@ -2342,8 +2358,12 @@
     }));
     $$("[data-practice-subject]").forEach(btn => btn.addEventListener("click", () => {
       if (state.pendingRecoveryId) {
+        if (releaseEnglishRecoveryBlock()) {
+          $("#englishAudioStatus").textContent = "已跳过英语音频卡住题，可先做其他科目";
+        } else {
         alert("当前错题还没订正，先做对讲解下方的同类变式。");
         return;
+        }
       }
       const subject = btn.dataset.practiceSubject;
       const pool = questions.filter(q => q.subject === subject);
@@ -2401,7 +2421,10 @@
       }
       if (result === "online") status.textContent = "播放完成";
       if (result === "system") status.textContent = "系统语音播放完成";
-      if (result === "failed") status.textContent = "请确认浏览器允许播放声音，或换系统浏览器/Chrome/平板浏览器重试";
+      if (result === "failed") {
+        status.textContent = "英语音频不可用，已显示原文，可继续做题或切换其他科目";
+        revealEnglishAudioFallback(q);
+      }
       if (result === "stopped") status.textContent = "已停止";
     });
     $("#unsteadyBtn").addEventListener("click", () => submitAnswer(true));
