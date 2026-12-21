@@ -60,32 +60,37 @@ img{display:block;max-width:100%}
 .sec-head h2{font-size:clamp(24px,3.1vw,34px);line-height:1.25;font-weight:700;margin-top:10px;letter-spacing:-.01em}
 .sec-head .aside{font-size:13.5px;color:var(--ed-muted);max-width:340px;line-height:1.6}
 
-/* Hero: Elevated Magazine Cover Opening */
-.hero{padding:56px 0 54px;border-bottom:1px solid var(--ed-line);background:radial-gradient(640px 360px at 88% 8%,rgba(198,83,45,.07),transparent 70%),radial-gradient(520px 320px at 8% 92%,rgba(44,107,89,.06),transparent 70%)}
-.hero-grid{display:grid;grid-template-columns:1.22fr .78fr;gap:44px;align-items:center}
-.hero h1{font-size:clamp(34px,4.6vw,52px);line-height:1.18;font-weight:700;letter-spacing:-.015em;margin:14px 0 18px;color:var(--ed-ink)}
+/* Hero: Balanced Magazine Cover + Aligned 3-Column Progression Strip */
+.hero{padding:54px 0 48px;border-bottom:1px solid var(--ed-line);background:radial-gradient(640px 360px at 88% 8%,rgba(198,83,45,.07),transparent 70%),radial-gradient(520px 320px at 8% 92%,rgba(44,107,89,.06),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.22fr .78fr;gap:42px;align-items:center}
+.hero h1{font-size:clamp(34px,4.5vw,50px);line-height:1.18;font-weight:700;letter-spacing:-.015em;margin:14px 0 16px;color:var(--ed-ink)}
 .hero h1 em{font-style:normal;color:var(--ed-terra)}
-.hero-sub{font-size:15.5px;color:var(--ed-ink);line-height:1.72;max-width:540px;font-weight:500;margin-bottom:22px}
-.hero-steps{display:grid;gap:9px;max-width:540px}
-.h-step{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.78);border:1px solid var(--ed-line);border-radius:12px;padding:10px 14px;backdrop-filter:blur(6px)}
-.h-step i{font-style:normal;flex:none;width:24px;height:24px;border-radius:7px;font-size:11px;font-weight:800;display:grid;place-items:center;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
-.h-step i.s1{background:var(--ed-terra-soft);color:var(--ed-terra)}
-.h-step i.s2{background:var(--ed-sage-soft);color:var(--ed-sage)}
-.h-step i.s3{background:#EAECEF;color:var(--ed-dark)}
-.h-step span{font-size:13.5px;color:var(--ed-body);line-height:1.45}
-.h-step b{color:var(--ed-ink);font-weight:700;margin-right:4px}
+.hero-sub{font-size:15px;color:var(--ed-body);line-height:1.75;max-width:530px;font-weight:400}
 
-/* Hero Right: Minimal Editorial Spec Sheet */
-.spec-card{background:var(--ed-white);border:1px solid var(--ed-line);border-radius:20px;padding:24px 24px 20px;box-shadow:var(--ed-shadow)}
-.spec-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--ed-line);margin-bottom:16px}
+/* Hero Right: Crisp 2x2 Architecture Card (Equal Visual Weight to Title Block) */
+.spec-card{background:var(--ed-white);border:1px solid var(--ed-line);border-radius:20px;padding:22px 22px 18px;box-shadow:var(--ed-shadow)}
+.spec-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:13px;border-bottom:1px solid var(--ed-line);margin-bottom:14px}
 .spec-top span{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--ed-muted)}
-.spec-top b{font-size:12px;color:var(--ed-sage);background:var(--ed-sage-soft);padding:3px 10px;border-radius:999px}
-.spec-list{display:grid;gap:12px}
-.spec-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:13.5px}
-.spec-row small{color:var(--ed-muted);font-size:12px;white-space:nowrap}
-.spec-row strong{color:var(--ed-ink);font-weight:700;text-align:right}
-.spec-bar{margin-top:16px;padding-top:14px;border-top:1px dashed var(--ed-line);display:flex;gap:6px;flex-wrap:wrap}
-.spec-bar span{font-size:11px;font-weight:600;color:var(--ed-body);background:var(--ed-paper);padding:3px 9px;border-radius:6px}
+.spec-top b{font-size:11.5px;color:var(--ed-sage);background:var(--ed-sage-soft);padding:3px 10px;border-radius:999px}
+.spec-grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:14px}
+.spec-cell{background:var(--ed-paper);border-radius:11px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.spec-cell small{font-size:10.5px;font-weight:700;letter-spacing:.06em;color:var(--ed-terra)}
+.spec-cell strong{font-size:13px;font-weight:700;color:var(--ed-ink)}
+.spec-cell strong em{font-style:normal;font-weight:500;color:var(--ed-muted);font-size:11.5px;margin-left:3px}
+.spec-foot{padding-top:12px;border-top:1px dashed var(--ed-line);display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:var(--ed-body)}
+.spec-foot strong{color:var(--ed-ink);font-weight:700}
+
+/* Hero Bottom: Unified Full-Width 3-Step Progression Ribbon */
+.hero-ribbon{margin-top:34px;background:rgba(255,255,255,.86);border:1px solid var(--ed-line);border-radius:18px;display:grid;grid-template-columns:repeat(3,1fr);box-shadow:0 4px 18px rgba(22,22,22,.03);overflow:hidden}
+.hr-col{padding:18px 22px;display:flex;align-items:flex-start;gap:13px;position:relative}
+.hr-col:not(:last-child){border-right:1px solid var(--ed-line)}
+.hr-num{flex:none;width:28px;height:28px;border-radius:8px;font-size:11.5px;font-weight:800;display:grid;place-items:center;margin-top:1px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.hr-num.s1{background:var(--ed-terra-soft);color:var(--ed-terra)}
+.hr-num.s2{background:var(--ed-sage-soft);color:var(--ed-sage)}
+.hr-num.s3{background:#EAECEF;color:var(--ed-dark)}
+.hr-txt{display:flex;flex-direction:column;gap:3px}
+.hr-txt strong{font-size:14px;font-weight:700;color:var(--ed-ink);line-height:1.35}
+.hr-txt span{font-size:12.5px;color:var(--ed-body);line-height:1.55}
 
 /* Section 01: Merged 3-Day Triptych (Artwork + Clear "讲什么" + "直接收获") */
 .triptych{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -203,7 +208,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 /* Responsive */
 @media (max-width:960px){
   .mast-links{display:none}
-  .hero-grid,.triptych,.deliv-top,.deliv-bot,.proof-grid,.cal-grid,.invite-foot{grid-template-columns:1fr}
+  .hero-grid,.hero-ribbon,.triptych,.deliv-top,.deliv-bot,.proof-grid,.cal-grid,.invite-foot{grid-template-columns:1fr}
+  .hr-col:not(:last-child){border-right:0;border-bottom:1px solid var(--ed-line)}
   .h-card{grid-template-columns:1fr}
   .h-art{min-height:165px}
   .who-cols{grid-template-columns:repeat(2,1fr)}
@@ -245,32 +251,51 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <span class="label">3 天线下实战 · 现场动手</span>
+        <span class="label">3 天线下实战 · 成都</span>
         <h1 class="serif">把 AI 从聊天框，<br>变成会干活的<em>本地项目</em></h1>
         <p class="hero-sub">AI 不该只是一个聊天框，而是自带 SOP、自带外部工具、能持续为你产生价值的本地项目。</p>
-        <div class="hero-steps">
-          <div class="h-step"><i class="s1">01</i><span><b>第一天 · 带着用</b>把我们做好的一系列现成 Skill 项目给到大家</span></div>
-          <div class="h-step"><i class="s2">02</i><span><b>第二天 · 改成你的</b>基于做好的流程，改成更适合你的版本</span></div>
-          <div class="h-step"><i class="s3">03</i><span><b>第三天 · 搭项目</b>按照你的需求，亲手搭建属于你的项目</span></div>
-        </div>
       </div>
 
       <aside class="spec-card">
         <div class="spec-top">
-          <span>COURSE OVERVIEW</span>
+          <span>AI 项目化四大组件</span>
           <b>用 · 改 · 造</b>
         </div>
-        <div class="spec-list">
-          <div class="spec-row"><small>核心理念</small><strong>本地系统才是资产，模型随时可换</strong></div>
-          <div class="spec-row"><small>授课形式</small><strong>3 天线下实战 · 成都</strong></div>
+        <div class="spec-grid4">
+          <div class="spec-cell"><small>01 · 大脑</small><strong>大模型<em>随时可换</em></strong></div>
+          <div class="spec-cell"><small>02 · 外壳</small><strong>Agent<em>驱动执行</em></strong></div>
+          <div class="spec-cell"><small>03 · 手册</small><strong>Skill<em>沉淀流程</em></strong></div>
+          <div class="spec-cell"><small>04 · 工具</small><strong>CLI · MCP<em>连接外部</em></strong></div>
         </div>
-        <div class="spec-bar">
-          <span>大脑（大模型）</span>
-          <span>外壳（Agent）</span>
-          <span>手册（Skill）</span>
-          <span>工具（CLI · MCP）</span>
+        <div class="spec-foot">
+          <span>核心理念</span>
+          <strong>本地系统才是资产，模型随时可换</strong>
         </div>
       </aside>
+    </div>
+
+    <div class="hero-ribbon">
+      <div class="hr-col">
+        <span class="hr-num s1">01</span>
+        <div class="hr-txt">
+          <strong>第一天 · 带着用</strong>
+          <span>把我们做好的一系列现成 Skill 项目给到大家</span>
+        </div>
+      </div>
+      <div class="hr-col">
+        <span class="hr-num s2">02</span>
+        <div class="hr-txt">
+          <strong>第二天 · 改成你的</strong>
+          <span>基于做好的流程，改成更适合你的版本</span>
+        </div>
+      </div>
+      <div class="hr-col">
+        <span class="hr-num s3">03</span>
+        <div class="hr-txt">
+          <strong>第三天 · 搭项目</strong>
+          <span>按照你的需求，亲手搭建属于你的项目</span>
+        </div>
+      </div>
     </div>
   </div>
 </header>
@@ -294,7 +319,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <div class="plate-meta">
             <span class="plate-step">DAY 01 · 带着用</span>
           </div>
-          <h3 class="serif">现成 Skill 项目给到大家，带着用</h3>
+          <h3 class="serif">现成 Skill 项目，现场带着用</h3>
           <ul class="day-pts">
             <li><b>统一底层架构</b>：大脑（大模型）+ 外壳 + 手册（Skill）+ 外部工具，工作流与模型解耦。</li>
             <li><b>上手接管电脑</b>：体验口述让 AI 直接操作电脑，并打通飞书 CLI 与抖音 CLI。</li>
