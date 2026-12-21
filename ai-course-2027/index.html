@@ -60,13 +60,20 @@ img{display:block;max-width:100%}
 .sec-head h2{font-size:clamp(24px,3.1vw,34px);line-height:1.25;font-weight:700;margin-top:10px;letter-spacing:-.01em}
 .sec-head .aside{font-size:13.5px;color:var(--ed-muted);max-width:340px;line-height:1.6}
 
-/* Hero: Asymmetric Gallery Opening */
-.hero{padding:60px 0 56px;border-bottom:1px solid var(--ed-line)}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:end}
-.hero h1{font-size:clamp(34px,4.8vw,54px);line-height:1.18;font-weight:700;letter-spacing:-.015em;margin:16px 0 22px;color:var(--ed-ink)}
+/* Hero: Elevated Magazine Cover Opening */
+.hero{padding:56px 0 54px;border-bottom:1px solid var(--ed-line);background:radial-gradient(640px 360px at 88% 8%,rgba(198,83,45,.07),transparent 70%),radial-gradient(520px 320px at 8% 92%,rgba(44,107,89,.06),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.22fr .78fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,52px);line-height:1.18;font-weight:700;letter-spacing:-.015em;margin:14px 0 18px;color:var(--ed-ink)}
 .hero h1 em{font-style:normal;color:var(--ed-terra)}
-.hero-lead{font-size:15.5px;color:var(--ed-body);line-height:1.8;max-width:560px}
-.hero-lead strong{color:var(--ed-ink);font-weight:700}
+.hero-sub{font-size:15.5px;color:var(--ed-ink);line-height:1.72;max-width:540px;font-weight:500;margin-bottom:22px}
+.hero-steps{display:grid;gap:9px;max-width:540px}
+.h-step{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.78);border:1px solid var(--ed-line);border-radius:12px;padding:10px 14px;backdrop-filter:blur(6px)}
+.h-step i{font-style:normal;flex:none;width:24px;height:24px;border-radius:7px;font-size:11px;font-weight:800;display:grid;place-items:center;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.h-step i.s1{background:var(--ed-terra-soft);color:var(--ed-terra)}
+.h-step i.s2{background:var(--ed-sage-soft);color:var(--ed-sage)}
+.h-step i.s3{background:#EAECEF;color:var(--ed-dark)}
+.h-step span{font-size:13.5px;color:var(--ed-body);line-height:1.45}
+.h-step b{color:var(--ed-ink);font-weight:700;margin-right:4px}
 
 /* Hero Right: Minimal Editorial Spec Sheet */
 .spec-card{background:var(--ed-white);border:1px solid var(--ed-line);border-radius:20px;padding:24px 24px 20px;box-shadow:var(--ed-shadow)}
@@ -153,34 +160,43 @@ img{display:block;max-width:100%}
 .who-col p{font-size:13px;color:var(--ed-body);line-height:1.6}
 
 .inst-wrap{margin-top:48px;padding-top:44px;border-top:1px solid var(--ed-line);display:grid;grid-template-columns:160px 1fr;gap:34px;align-items:center}
-.inst-seal{aspect-ratio:1;border-radius:24px;background:linear-gradient(155deg,#1D1F25 0%,#121318 100%);color:#F7F5F0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;position:relative;overflow:hidden}
-.inst-seal:after{content:"";position:absolute;right:-24px;bottom:-24px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(198,83,45,.45),transparent 70%)}
+.inst-seal{aspect-ratio:1;border-radius:24px;background:linear-gradient(155deg,#25473E 0%,#18312B 100%);color:#FAF7F0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;position:relative;overflow:hidden;box-shadow:0 12px 28px rgba(24,49,43,.16)}
+.inst-seal:after{content:"";position:absolute;right:-24px;bottom:-24px;width:96px;height:96px;border-radius:50%;background:radial-gradient(circle,rgba(218,125,84,.48),transparent 70%)}
 .inst-seal strong{font-size:60px;font-weight:700;line-height:1}
-.inst-seal span{font-size:10.5px;letter-spacing:.16em;color:rgba(247,245,240,.65)}
+.inst-seal span{font-size:10.5px;letter-spacing:.16em;color:rgba(250,247,240,.72)}
 .inst-body h3{font-size:28px;font-weight:700;color:var(--ed-ink)}
 .inst-body .handle{font-size:13.5px;font-weight:600;color:var(--ed-terra);margin:4px 0 12px}
 .inst-body p{font-size:14.2px;color:var(--ed-body);max-width:620px}
 .inst-lines{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .inst-lines span{font-size:12.5px;color:var(--ed-ink);background:var(--ed-paper);padding:7px 12px;border-radius:8px}
 
-/* Section 05: Invitation-Style Closing Schedule */
-.closing{padding:68px 0 60px}
-.invite{background:var(--ed-dark);color:#F7F5F0;border-radius:28px;padding:44px 42px;position:relative;overflow:hidden;box-shadow:var(--ed-shadow-lg)}
-.invite:before{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(198,83,45,.22),transparent 70%);pointer-events:none}
-.invite-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-bottom:26px;border-bottom:1px solid var(--ed-line-dark);margin-bottom:26px;position:relative;z-index:2}
-.invite-head h2{font-size:clamp(25px,3.4vw,36px);font-weight:700;margin-top:8px;color:#fff}
-.invite-head p{font-size:14px;color:rgba(255,255,255,.64);max-width:360px}
+/* Section 05: Warm Sunlit Linen & Sage Invitation Closing (High Trust + Approachable) */
+.closing{padding:64px 0 56px}
+.invite{background:linear-gradient(145deg,#FBF8F2 0%,#F3ECE1 52%,#EBF3EF 100%);color:var(--ed-ink);border:1px solid rgba(198,83,45,.16);border-radius:28px;padding:44px 42px;position:relative;overflow:hidden;box-shadow:0 14px 40px rgba(44,107,89,.07)}
+.invite:before{content:"";position:absolute;right:-90px;top:-90px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(198,83,45,.11),transparent 70%);pointer-events:none}
+.invite:after{content:"";position:absolute;left:-70px;bottom:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(44,107,89,.11),transparent 70%);pointer-events:none}
+.invite-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-bottom:26px;border-bottom:1px solid rgba(22,22,22,.08);margin-bottom:26px;position:relative;z-index:2}
+.invite-head h2{font-size:clamp(25px,3.3vw,35px);font-weight:700;margin-top:8px;color:var(--ed-ink);line-height:1.25}
+.invite-head p{font-size:14px;color:var(--ed-body);max-width:390px;line-height:1.68}
 
 .cal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:18px;position:relative;z-index:2}
-.cal{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.11);border-radius:18px;padding:22px 22px 20px}
-.cal small{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;color:#E48B6B;margin-bottom:8px}
-.cal strong{display:block;font-size:23px;font-weight:700;color:#fff;letter-spacing:.01em}
-.cal span{display:block;font-size:12.5px;color:rgba(255,255,255,.58);margin-top:5px}
+.cal{background:rgba(255,255,255,.92);border:1px solid rgba(22,22,22,.07);border-radius:18px;padding:22px 22px 20px;box-shadow:0 6px 20px rgba(22,22,22,.04);position:relative;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease}
+.cal:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(44,107,89,.09)}
+.cal:before{content:"";position:absolute;left:0;top:0;right:0;height:3.5px;background:linear-gradient(90deg,var(--ed-terra),#E28C66)}
+.cal.sage:before{background:linear-gradient(90deg,var(--ed-sage),#5EA28E)}
+.cal small{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--ed-terra);margin-bottom:8px}
+.cal.sage small{color:var(--ed-sage)}
+.cal strong{display:block;font-size:22px;font-weight:700;color:var(--ed-ink);letter-spacing:.01em}
+.cal span{display:block;font-size:12.5px;color:var(--ed-muted);margin-top:6px}
 
 .invite-foot{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;position:relative;z-index:2}
-.if-box{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.if-box small{font-size:12px;color:rgba(255,255,255,.55)}
-.if-box strong{font-size:15.5px;font-weight:700;color:#fff}
+.if-box{background:rgba(255,255,255,.88);border:1px solid rgba(22,22,22,.07);border-radius:16px;padding:16px 20px;display:flex;align-items:center;gap:14px;box-shadow:0 4px 14px rgba(22,22,22,.03)}
+.if-ico{width:40px;height:40px;border-radius:12px;flex:none;display:grid;place-items:center;background:var(--ed-sage-soft);color:var(--ed-sage)}
+.if-ico.warm{background:var(--ed-terra-soft);color:var(--ed-terra)}
+.if-ico svg{width:19px;height:19px}
+.if-txt{display:flex;flex-direction:column;gap:2px}
+.if-txt small{font-size:11.5px;font-weight:600;color:var(--ed-muted)}
+.if-txt strong{font-size:15.5px;font-weight:700;color:var(--ed-ink)}
 
 footer{padding:22px 0 34px;color:var(--ed-muted);font-size:12px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -202,7 +218,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .wrap{padding:0 18px}
   .hero{padding:38px 0 42px}
   .who-cols,.big-trio{grid-template-columns:1fr}
-  .if-box{flex-direction:column;align-items:flex-start;gap:4px}
 }
 </style>
 </head>
@@ -233,12 +248,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div>
         <span class="label">3 天线下实战 · 现场动手</span>
         <h1 class="serif">把 AI 从聊天框，<br>变成会干活的<em>本地项目</em></h1>
-        <p class="hero-lead">
-          AI 不该只是一个聊天框，而是自带 SOP、自带外部工具、能持续为你产生价值的本地项目。<br>
-          <strong>第一天</strong>把我们做好的一系列现成 Skill 项目给到大家，带着用；<br>
-          <strong>第二天</strong>基于做好的流程，改成更适合你的版本；<br>
-          <strong>第三天</strong>按照你的需求，亲手搭建属于你的项目。
-        </p>
+        <p class="hero-sub">AI 不该只是一个聊天框，而是自带 SOP、自带外部工具、能持续为你产生价值的本地项目。</p>
+        <div class="hero-steps">
+          <div class="h-step"><i class="s1">01</i><span><b>第一天 · 带着用</b>把我们做好的一系列现成 Skill 项目给到大家</span></div>
+          <div class="h-step"><i class="s2">02</i><span><b>第二天 · 改成你的</b>基于做好的流程，改成更适合你的版本</span></div>
+          <div class="h-step"><i class="s3">03</i><span><b>第三天 · 搭项目</b>按照你的需求，亲手搭建属于你的项目</span></div>
+        </div>
       </div>
 
       <aside class="spec-card">
@@ -248,8 +263,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         </div>
         <div class="spec-list">
           <div class="spec-row"><small>核心理念</small><strong>本地系统才是资产，模型随时可换</strong></div>
-          <div class="spec-row"><small>现场交付</small><strong>5 套现成实战项目 + 个人定制方案</strong></div>
-          <div class="spec-row"><small>难度节奏</small><strong>10–30 分 → 30–60 分 → 60–90+ 分</strong></div>
           <div class="spec-row"><small>授课形式</small><strong>3 天线下实战 · 成都</strong></div>
         </div>
         <div class="spec-bar">
@@ -329,11 +342,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <ul class="day-pts">
             <li><b>知识库与团队 MCP</b>：先筛有无、按量选型（Skill / 飞书表 / RAG）、权限卡在飞书层，现场演示资料变 MCP。</li>
             <li><b>四步从零建项目</b>：划清项目边界，全复盘抖音精准获客四步法，对比一键生成与单点打磨。</li>
-            <li><b>一对一业务拆解</b>：围绕 4 个核心问题梳理你的真实业务，现场动手先跑通最轻一环。</li>
+            <li><b>一对一业务拆解</b>：围绕你的真实业务逐一梳理定位与项目边界，理清最适合落地的 AI 化方向。</li>
           </ul>
           <div class="plate-gain">
             <small>DAY 03 直接收获</small>
-            <strong>建好个人/团队知识库架构，现场跑通业务关键一环，会后出具一份个人定制方案</strong>
+            <strong>建好个人/团队知识库架构，掌握四步建项目方法，会后出具一份个人定制方案</strong>
           </div>
         </div>
       </article>
@@ -352,41 +365,31 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <p class="aside">覆盖信息输入、长文蒸馏、风格知识库、全流程 AI 剪辑与轻量小程序制作。</p>
     </div>
 
-    <!-- Top Row: 2 Horizontal Flagship Cards -->
+    <!-- Top Row: PROJECT 01 & PROJECT 02 (Horizontal Flagship Cards) -->
     <div class="deliv-top">
       <article class="h-card">
-        <div class="h-art"><img src="assets/proj4-edit.jpg" alt="AI 全流程自动剪辑"></div>
+        <div class="h-art"><img src="assets/proj1-radar.jpg" alt="高质量自动信息源"></div>
         <div class="h-body">
-          <span class="h-tag">PROJECT 04 · 100% AI 剪辑工作流</span>
-          <h3 class="serif">AI 全流程自动剪辑</h3>
-          <p>从规整口播到直播/讲课切片全跑通。AI 先出文稿、粗剪、横竖屏包装与封面，人只做关键审稿判断。</p>
-          <div class="flow-line"><span>原片</span><i>→</i><span>审稿闸</span><i>→</i><span>粗剪</span><i>→</i><span>包装+封面</span></div>
+          <span class="h-tag">PROJECT 01 · 信息获取</span>
+          <h3 class="serif">高质量自动信息源</h3>
+          <p>聚焦 X 与 YouTube 精选博主，每天早 7 点自动汇总近 24 小时前沿动态，并反过来向你提问讨论。</p>
+          <div class="flow-line"><span>X · YouTube</span><i>→</i><span>07:00 推送</span><i>→</i><span>反向提问</span></div>
         </div>
       </article>
 
       <article class="h-card">
-        <div class="h-art"><img src="assets/proj2-distill.jpg" alt="长内容蒸馏工作区"></div>
+        <div class="h-art"><img src="assets/proj2-distill.jpg" alt="长内容蒸馏流水线"></div>
         <div class="h-body">
-          <span class="h-tag">PROJECT 02 · 一段录音三条产出线</span>
+          <span class="h-tag">PROJECT 02 · 长内容蒸馏</span>
           <h3 class="serif">长内容蒸馏流水线</h3>
           <p>讲课、会议与聊天录音不再吃灰。一次输入自动蒸馏出朋友圈/小红书图文、公众号排版长文与口播建议。</p>
-          <div class="flow-line"><span>录音</span><i>→</i><span>朋友圈</span><i>·</i><span>公众号</span><i>·</i><span>口播稿</span></div>
+          <div class="flow-line"><span>一段录音</span><i>→</i><span>朋友圈</span><i>·</i><span>公众号</span><i>·</i><span>口播稿</span></div>
         </div>
       </article>
     </div>
 
-    <!-- Bottom Row: 3 Compact Vertical Gallery Cards -->
+    <!-- Bottom Row: PROJECT 03, 04, 05 (Compact Vertical Gallery Cards) -->
     <div class="deliv-bot">
-      <article class="v-card">
-        <div class="v-art"><img src="assets/proj1-radar.jpg" alt="高质量自动信息源"></div>
-        <div class="v-body">
-          <small>PROJECT 01 · 信息获取</small>
-          <h3 class="serif">高质量自动信息源</h3>
-          <p>聚焦 X 与 YouTube 精选博主，每天早 7 点自动汇总近 24 小时前沿动态，并反过来向你提问讨论。</p>
-          <div class="v-tags"><span>07:00 定时推送</span><span>反向提问讨论</span></div>
-        </div>
-      </article>
-
       <article class="v-card">
         <div class="v-art"><img src="assets/proj3-style.jpg" alt="内容生产 灵魂风格与知识库"></div>
         <div class="v-body">
@@ -394,6 +397,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <h3 class="serif">灵魂风格 + 知识库 MCP</h3>
           <p>用代表作反推出带有个人辨识度的风格文案 Skill，挂载独立知识库 MCP，写内容与聊客户随时调用。</p>
           <div class="v-tags"><span>个人风格 Skill</span><span>知识库 MCP</span></div>
+        </div>
+      </article>
+
+      <article class="v-card">
+        <div class="v-art"><img src="assets/proj4-edit.jpg" alt="AI 全流程自动剪辑"></div>
+        <div class="v-body">
+          <small>PROJECT 04 · 自动剪辑</small>
+          <h3 class="serif">AI 全流程自动剪辑</h3>
+          <p>从规整口播到直播/讲课切片全跑通。AI 先出文稿、粗剪、横竖屏包装与封面，人只做关键审稿判断。</p>
+          <div class="v-tags"><span>人工审稿闸</span><span>粗剪 + 包装 + 封面</span></div>
         </div>
       </article>
 
@@ -513,44 +526,54 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
-<!-- 05: INVITATION-STYLE SCHEDULE AT THE BOTTOM -->
+<!-- 05: WARM INVITATION-STYLE SCHEDULE AT THE BOTTOM -->
 <section class="closing" id="schedule">
   <div class="wrap">
     <div class="invite">
       <div class="invite-head">
         <div>
-          <span class="label" style="color:#E48B6B">2027 Q1 · 成都三期排期</span>
-          <h2 class="serif">带着电脑来，带着你的本地系统走</h2>
+          <span class="label">2027 年 1–3 月 · 成都三期排期</span>
+          <h2 class="serif">来成都，三天一起把你的项目跑起来</h2>
         </div>
-        <p>三天线下现场动手：用现成的，改成你的，再按你的需求搭出自己的项目。</p>
+        <p>不用担心基础，先从装上现成项目开始，三天一步步改成属于你的版本。</p>
       </div>
 
       <div class="cal-grid">
         <div class="cal">
           <small>01 / JANUARY · 一月班</small>
-          <strong class="serif">2027.01.15 – 01.17</strong>
+          <strong class="serif">2027 年 1 月 15 – 17 日</strong>
           <span>成都 · 3 天线下实战</span>
         </div>
-        <div class="cal">
+        <div class="cal sage">
           <small>02 / FEBRUARY · 二月班</small>
-          <strong class="serif">2027.02.26 – 02.28</strong>
+          <strong class="serif">2027 年 2 月 26 – 28 日</strong>
           <span>成都 · 3 天线下实战</span>
         </div>
         <div class="cal">
           <small>03 / MARCH · 三月班</small>
-          <strong class="serif">2027.03.20 – 03.22</strong>
+          <strong class="serif">2027 年 3 月 20 – 22 日</strong>
           <span>成都 · 3 天线下实战</span>
         </div>
       </div>
 
       <div class="invite-foot">
         <div class="if-box">
-          <small>上课地点与形式</small>
-          <strong>成都 · 3 天线下动手</strong>
+          <div class="if-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </div>
+          <div class="if-txt">
+            <small>上课地点与形式</small>
+            <strong>成都 · 3 天线下动手</strong>
+          </div>
         </div>
         <div class="if-box">
-          <small>联系客服</small>
-          <strong>请联系您的专属客服顾问</strong>
+          <div class="if-ico warm">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </div>
+          <div class="if-txt">
+            <small>联系客服</small>
+            <strong>请联系您的专属客服顾问</strong>
+          </div>
         </div>
       </div>
     </div>
