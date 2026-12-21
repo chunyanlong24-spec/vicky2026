@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>自然流 · 私域数据中台 — App Store 编辑挚爱展示页</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky 极简顶部导航（滚过首屏后平滑浮现） -->
+  <header class="sticky-nav" id="stickyNav" aria-label="页面导航">
+    <div class="sticky-nav-inner">
+      <a class="nav-brand" href="#top">
+        <span class="mini-squircle" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="9" fill="url(#navGrad)"/>
+            <path d="M9 18L17 11V25L9 18Z" fill="#F9F9F9" fill-opacity="0.94"/>
+            <path d="M19 12.5H27" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M19 16.2H27" stroke="#F9F9F9" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M19 19.9H27" stroke="#93C5FD" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M19 23.6H27" stroke="#FCA5A5" stroke-width="2.4" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="navGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#3E9674"/>
+                <stop offset="1" stop-color="#1D5942"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="nav-brand-text">自然流 · 私域数据中台</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#editorial">编辑手记</a>
+        <a href="#pipeline">核心闭环</a>
+        <a href="#router-demo">指令沙盒</a>
+        <a href="#skills-demo">专属技能</a>
+        <a href="#specs">套件信息</a>
+      </nav>
+      <a class="nav-cta" href="#quickstart">快速上手</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero 首屏：Apple App Store Today 大圆角卡片 -->
+    <section class="hero-stage">
+      <div class="hero-card">
+        <img
+          class="hero-art"
+          src="assets/hero-editorial.jpg"
+          alt="鼠尾草翡翠苹果编辑风噪点版画插画：棱镜将一束原始数据卡片折射为四端增长流"
+        />
+        <div class="hero-veil" aria-hidden="true"></div>
+
+        <!-- macOS 顶部窗口控制栏 -->
+        <div class="hero-topbar">
+          <div class="hero-topbar-left">
+            <div class="traffic-lights" aria-hidden="true">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <button class="glass-back-btn" id="scrollToEditorial" type="button" title="浏览编辑评测" aria-label="浏览编辑评测">
+              <svg viewBox="0 0 20 20" fill="none" width="16" height="16">
+                <path d="M12.5 5L7.5 10L12.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <div class="version-pill">v2.0 · 四端增长反哺引擎</div>
+        </div>
+
+        <!-- 左上角编辑部大标题 -->
+        <div class="hero-copy">
+          <p class="hero-eyebrow">编辑挚爱 · 商业数据工作流</p>
+          <h1 class="hero-title">自然流<br />私域数据中台</h1>
+          <p class="hero-subtitle">
+            从 1.0 事后算账，跃迁至 2.0 四端反哺。一份微信聊天总表「一鱼四吃」，每周 3 分钟产出可投屏的周会简报。
+          </p>
+        </div>
+
+        <!-- 底部悬浮毛玻璃 App Dock -->
+        <div class="hero-dock">
+          <div class="dock-left">
+            <div class="app-squircle" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="64" height="64" rx="16" fill="url(#appIconGrad)"/>
+                <circle cx="50" cy="14" r="14" fill="#F59E0B" fill-opacity="0.18"/>
+                <path d="M15 32L31 18V46L15 32Z" fill="#FBF9F7"/>
+                <path d="M35 21H50" stroke="#FBBF24" stroke-width="4" stroke-linecap="round"/>
+                <path d="M35 28.3H50" stroke="#FBF9F7" stroke-width="4" stroke-linecap="round"/>
+                <path d="M35 35.7H50" stroke="#93C5FD" stroke-width="4" stroke-linecap="round"/>
+                <path d="M35 43H50" stroke="#FCA5A5" stroke-width="4" stroke-linecap="round"/>
+                <defs>
+                  <linearGradient id="appIconGrad" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#3E9674"/>
+                    <stop offset="1" stop-color="#1B513C"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="dock-meta">
+              <div class="dock-title">私域数据中台 · Ziranliu Hub</div>
+              <div class="dock-desc">后台数仓 · 7 模块隔离 · 双层周会简报</div>
+            </div>
+          </div>
+          <div class="dock-right">
+            <a class="dock-cta" href="#router-demo">体验指令路由</a>
+            <span class="dock-caption">lark-cli 驱动 · 写前必预览</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 编辑手记 & 4 宫格大数字 -->
+    <section class="editorial-section" id="editorial">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">编辑手记 · WHY WE LOVE IT</span>
+          <h2 class="section-title">把每周半天的导表与算账，浓缩成说一句人话的优雅闭环。</h2>
+        </div>
+
+        <div class="editorial-story">
+          <p class="drop-cap">
+            私域运营团队最消耗心力的，从来不是看懂数据，而是「数据散落各处却又不敢乱动」。进线表、营收表、微信聊天导出、意向跟进表和云盘存档各自为政，一旦多人改表或粘贴并发，公式表就容易串行、老客复购线索也常在改分组后悄悄漏掉。
+          </p>
+          <p>
+            《自然流 · 私域数据中台》没有堆砌花哨的大屏，而是用极度克制的工程纪律重构了整套周度运转：先将飞书大盘 33 项杂乱对象精简为 <strong>4 个清晰文件夹与 18 张唯一职责核心表</strong>，再以 <strong>7 个严格隔离的业务模块</strong> 划清写入白名单。你只需要把每周导出的聊天 Excel 放进 <code>inbox/</code>，系统便自动体检断档、生成变更预览，经确认后一次性完成大盘同步、双通道防漏意向分析、按人增量聊天卡存档与 <strong>内容 / 销售 / 朋友圈 / 产品四端反哺</strong>。
+          </p>
+        </div>
+
+        <div class="metrics-grid">
+          <article class="metric-card">
+            <span class="metric-tag">架构边界</span>
+            <div class="metric-value">7</div>
+            <div class="metric-label">严格隔离业务模块</div>
+            <p class="metric-note">01~07 各守 <code>writable_targets</code> 白名单，杜绝跨模块串表越权。</p>
+          </article>
+          <article class="metric-card">
+            <span class="metric-tag">大盘瘦身</span>
+            <div class="metric-value">18</div>
+            <div class="metric-label">飞书核心唯一职责表</div>
+            <p class="metric-note">清理 11 项冗余空表与旧仪表盘，4 文件夹归位 + 4 页 BaseApp 门户。</p>
+          </article>
+          <article class="metric-card">
+            <span class="metric-tag">流水线杠杆</span>
+            <div class="metric-value">1→4</div>
+            <div class="metric-label">微信聊天「一鱼四吃」</div>
+            <p class="metric-note">同一份总表同步大盘 4 表、双通道意向 17 列、聊天卡与四端反哺。</p>
+          </article>
+          <article class="metric-card">
+            <span class="metric-tag">真机压测</span>
+            <div class="metric-value">76,385</div>
+            <div class="metric-label">真实年度聊天行验证</div>
+            <p class="metric-note">已用全年真实聊天总表端到端跑通防重增量同步、周报生成与归档。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 核心闭环架构 -->
+    <section class="pipeline-section" id="pipeline">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">核心闭环 · END-TO-END FLOW</span>
+          <h2 class="section-title">四段式精密流转，每一笔写入都有预览、防重与审计日志。</h2>
+        </div>
+
+        <div class="pipeline-visual-card">
+          <img
+            src="assets/pipeline-editorial.jpg"
+            alt="四阶段数据闭环苹果编辑风插画：进线清洗、一鱼四吃折射、公式重算守护与四端反哺输出"
+          />
+        </div>
+
+        <div class="stage-grid">
+          <article class="stage-card">
+            <div class="stage-num">01</div>
+            <h3>进线与营收底表质检</h3>
+            <p>清洗 iCRM 进线与当周成交，强制校验期数、转介绍、2 人同行与「临门唤醒源」，确保底表异常标记归零后才进入下一步。</p>
+            <div class="pill-row">
+              <span class="file-pill">01-icrm-leads</span>
+              <span class="file-pill">02-revenue-entry</span>
+            </div>
+          </article>
+
+          <article class="stage-card">
+            <div class="stage-num">02</div>
+            <h3>微信聊天「一鱼四吃」</h3>
+            <p>先检时间断档与撤回消息过滤，再防重同步大盘 4 表；意向表启用「分组=意向 + 反扫历史老客」双通道防漏，云盘聊天卡按时间戳增量追加。</p>
+            <div class="pill-row">
+              <span class="file-pill">sync_chat_tables.py</span>
+              <span class="file-pill">04-yixiang-analysis</span>
+              <span class="file-pill">sync_archive_cards.py</span>
+            </div>
+          </article>
+
+          <article class="stage-card">
+            <div class="stage-num">03</div>
+            <h3>内容供给 & 公式表守护</h3>
+            <p>同步IP 矩阵双号周度内容方向，静待飞书 5 张核心公式表自动重算；停用自然周并发补行坑、保留 3 条月度补行流，只读保护外部案例库。</p>
+            <div class="pill-row">
+              <span class="file-pill">06-douyin-content</span>
+              <span class="file-pill">feishu_targets.yaml</span>
+            </div>
+          </article>
+
+          <article class="stage-card">
+            <div class="stage-num">04</div>
+            <h3>双层周会简报 & 四端反哺</h3>
+            <p>按定稿 <code>1→4→5→2</code> 顺序渲染宽屏 HTML 周会简报，下半页输出 3 句脱敏原声与内容/销售/朋友圈/产品四端行动单，一键归档并发布妙搭。</p>
+            <div class="pill-row">
+              <span class="file-pill">generate_weekly_brief.py</span>
+              <span class="file-pill">web-brief/index.html</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 交互演示 1：自然语言指令路由器 & 隔离红线沙盒 -->
+    <section class="interactive-section" id="router-demo">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">真实交互体验 · INTENT ROUTER & GUARDRAIL SANDBOX</span>
+          <h2 class="section-title">说一句日常大白话，看看中台如何精准路由并锁死写入边界。</h2>
+          <p class="section-desc">以下全部来自项目真实 <code>AGENTS.md</code> 自然语言路由表。点击左侧任一指令，实时模拟中台的模块隔离判定与预览策略。</p>
+        </div>
+
+        <div class="router-sandbox">
+          <div class="router-list" id="routerList" role="tablist" aria-label="自然语言指令列表">
+            <!-- 由 app.js 基于真实路由表渲染 -->
+          </div>
+
+          <div class="router-inspector" id="routerInspector" aria-live="polite">
+            <!-- 由 app.js 动态渲染当前选中指令的隔离详情 -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 交互演示 2：3 大专属 Skill 切换台 & 周度 5 步全链路核对器 -->
+    <section class="skills-section" id="skills-demo">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">项目级技能包 · BUILT-IN SKILLS & WEEKLY RUNBOOK</span>
+          <h2 class="section-title">3 个开箱即用的专属 Skill，配一套可勾选的周度标准流。</h2>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skill-workbench">
+            <div class="skill-tabs" id="skillTabs" role="tablist" aria-label="专属 Skill 切换">
+              <!-- 由 app.js 渲染 -->
+            </div>
+            <div class="skill-panel" id="skillPanel">
+              <!-- 由 app.js 渲染 -->
+            </div>
+          </div>
+
+          <aside class="checklist-card">
+            <div class="checklist-header">
+              <div>
+                <span class="checklist-kicker">每周全套私域数据</span>
+                <h3>5 步标准执行核对器</h3>
+              </div>
+              <span class="progress-badge" id="checklistProgress">0 / 5</span>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="checklistBar" style="width: 0%;"></div>
+            </div>
+            <ul class="checklist-items" id="checklistItems">
+              <!-- 由 app.js 渲染可交互勾选清单 -->
+            </ul>
+            <div class="checklist-footer">
+              <span id="checklistHint">勾选每一步，模拟周度全链路写前预览与校验节奏。</span>
+              <button type="button" class="text-btn" id="resetChecklist">重置进度</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 快速上手 & 深色终端目录树 -->
+    <section class="quickstart-section" id="quickstart">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">快速上手 · QUICK START & ARCHITECTURE</span>
+          <h2 class="section-title">挂载目录即开箱可用，结构清晰如标准工程仓。</h2>
+        </div>
+
+        <div class="quickstart-grid">
+          <div class="qs-card">
+            <div class="qs-tabs" id="qsTabs" role="tablist">
+              <!-- 由 app.js 渲染 -->
+            </div>
+            <div class="qs-content" id="qsContent">
+              <!-- 由 app.js 渲染 -->
+            </div>
+          </div>
+
+          <div class="terminal-window" aria-label="项目目录架构">
+            <div class="terminal-bar">
+              <div class="traffic-lights" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="terminal-title">~/ziranliu-data-hub</span>
+            </div>
+            <pre class="terminal-body"><code>私域数据中台/
+├── <span class="t-hl">AGENTS.md</span>                  <span class="t-dim"># 总控铁律与 8 条自然语言路由</span>
+├── <span class="t-hl">README.md</span>                  <span class="t-dim"># 周例行极简操作手册</span>
+├── <span class="t-hl">项目蓝图.md</span>                <span class="t-dim"># 8 节标准架构与决策演进</span>
+├── config/
+│   └── <span class="t-amber">feishu_targets.yaml</span>    <span class="t-dim"># 全量资产 Token、白名单与只读区</span>
+├── .agents/skills/
+│   ├── <span class="t-green">chat-full-pipeline/</span>    <span class="t-dim"># 微信聊天总表一鱼四吃</span>
+│   ├── <span class="t-green">weekly-executive-brief/</span><span class="t-dim"># 1→4→5→2 双层简报与四端反哺</span>
+│   └── <span class="t-green">feishu-data-hygiene/</span>   <span class="t-dim"># 大盘质检与防并发重复维护</span>
+├── modules/
+│   ├── 01-icrm-leads/         <span class="t-dim"># iCRM 进线清洗 SOP</span>
+│   ├── 02-revenue-entry/      <span class="t-dim"># 成交营收与临门唤醒源</span>
+│   ├── 03-jinxian-chat/       <span class="t-dim"># sync_chat_tables.py</span>
+│   ├── 04-yixiang-analysis/   <span class="t-dim"># 双通道防漏意向 17 列</span>
+│   ├── 05-chat-archive/       <span class="t-dim"># sync_archive_cards.py</span>
+│   ├── 06-douyin-content/     <span class="t-dim"># IP 矩阵双号内容拉取</span>
+│   └── 07-weekly-report/      <span class="t-dim"># generate_weekly_brief.py</span>
+├── inbox/                     <span class="t-dim"># 每周导出 Excel 收件箱</span>
+├── outputs/                   <span class="t-dim"># 变更预览与高颜值 HTML 简报</span>
+├── web-brief/                 <span class="t-dim"># 妙搭在线周报同步发布目录</span>
+└── logs/                      <span class="t-dim"># 每次飞书写入与清理审计日志</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- App Store 风格套件信息规格表 -->
+    <section class="specs-section" id="specs">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">套件信息 · INFORMATION</span>
+          <h2 class="section-title">产品规格与治理红线</h2>
+        </div>
+
+        <dl class="specs-grid">
+          <div class="spec-row">
+            <dt>项目归属</dt>
+            <dd>自然流（ziranliu）· 销售与私域数据中台</dd>
+          </div>
+          <div class="spec-row">
+            <dt>当前版本</dt>
+            <dd>v2.0（已通过端到端全链路验证）</dd>
+          </div>
+          <div class="spec-row">
+            <dt>唯一飞书通道</dt>
+            <dd><code>lark-cli --as user</code>（严禁绕过或未授权写入）</dd>
+          </div>
+          <div class="spec-row">
+            <dt>飞书底座规模</dt>
+            <dd>4 大后台文件夹 · 18 核心表 · 5 公式表 · 4 页 BaseApp 门户</dd>
+          </div>
+          <div class="spec-row">
+            <dt>简报排版规范</dt>
+            <dd>v3.1 定稿 <code>1→4→5→2</code> 双层宽屏 HTML + 四端行动单</dd>
+          </div>
+          <div class="spec-row">
+            <dt>隐私与脱敏红线</dt>
+            <dd>先预览获准再写入；对外简报零客户真名、零未授权价格、过滤撤回消息</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 同色系闭幕卡片 -->
+    <section class="closing-section">
+      <div class="container">
+        <div class="closing-card">
+          <span class="closing-kicker">编辑挚爱 · 鼠尾草翡翠专属定调</span>
+          <h2>让每一周的真实对话，都沉淀成可执行的增长指令。</h2>
+          <p>本展示页依据《自然流 · 私域数据中台》本地真实项目文档与脚本架构生成，遵循商业数据交付气质匹配鼠尾草翡翠编辑风色系，零虚构指标、零敏感信息外泄。</p>
+          <div class="closing-actions">
+            <a class="closing-btn-primary" href="#router-demo">再试一次指令沙盒</a>
+            <a class="closing-btn-ghost" href="#top">回到顶部首屏</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>自然流 · 私域数据中台 Showcase</span>
+      <span>由 apple-showcase-page 技能构建 · 纯原生零依赖</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
