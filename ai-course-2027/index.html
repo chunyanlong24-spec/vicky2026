@@ -12,7 +12,6 @@
   --ed-paper2:#EFECE4;
   --ed-white:#FFFFFF;
   --ed-dark:#15171C;
-  --ed-dark2:#1E2128;
   --ed-ink:#161616;
   --ed-body:#525252;
   --ed-muted:#8A8882;
@@ -21,7 +20,7 @@
   --ed-sage:#2C6B59;
   --ed-sage-soft:#EAF3F0;
   --ed-line:rgba(22,22,22,.085);
-  --ed-line-dark:rgba(255,255,255,.10);
+  --ed-line-dark:rgba(255,255,255,.11);
   --ed-shadow:0 6px 24px rgba(22,22,22,.045);
   --ed-shadow-lg:0 18px 44px rgba(22,22,22,.08);
   background:var(--ed-paper);
@@ -45,16 +44,16 @@ img{display:block;max-width:100%}
 .mast-brand{display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:700;letter-spacing:.02em;color:var(--ed-ink);white-space:nowrap}
 .mast-dot{width:9px;height:9px;border-radius:50%;background:var(--ed-terra)}
 .mast-brand small{font-weight:400;color:var(--ed-muted);font-size:12.5px}
-.mast-links{display:flex;gap:26px;font-size:13px;font-weight:500;color:var(--ed-body)}
+.mast-links{display:flex;gap:28px;font-size:13px;font-weight:500;color:var(--ed-body)}
 .mast-links a{transition:.2s}
 .mast-links a:hover{color:var(--ed-terra)}
 .mast-pill{font-size:12px;font-weight:600;padding:6px 14px;border-radius:999px;background:var(--ed-dark);color:#fff;white-space:nowrap;transition:.2s}
 .mast-pill:hover{background:var(--ed-terra)}
 
 /* Shared Section Rhythm */
-.sec{padding:76px 0}
-.sec-sm{padding:56px 0}
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.sec{padding:72px 0}
+.white-band{background:var(--ed-white);border-top:1px solid var(--ed-line);border-bottom:1px solid var(--ed-line)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:34px}
 .sec-head-left{max-width:680px}
 .label{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ed-terra)}
 .label:before{content:"";width:18px;height:1.5px;background:var(--ed-terra)}
@@ -62,7 +61,7 @@ img{display:block;max-width:100%}
 .sec-head .aside{font-size:13.5px;color:var(--ed-muted);max-width:340px;line-height:1.6}
 
 /* Hero: Asymmetric Gallery Opening */
-.hero{padding:64px 0 60px;border-bottom:1px solid var(--ed-line)}
+.hero{padding:60px 0 56px;border-bottom:1px solid var(--ed-line)}
 .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:end}
 .hero h1{font-size:clamp(34px,4.8vw,54px);line-height:1.18;font-weight:700;letter-spacing:-.015em;margin:16px 0 22px;color:var(--ed-ink)}
 .hero h1 em{font-style:normal;color:var(--ed-terra)}
@@ -81,26 +80,34 @@ img{display:block;max-width:100%}
 .spec-bar{margin-top:16px;padding-top:14px;border-top:1px dashed var(--ed-line);display:flex;gap:6px;flex-wrap:wrap}
 .spec-bar span{font-size:11px;font-weight:600;color:var(--ed-body);background:var(--ed-paper);padding:3px 9px;border-radius:6px}
 
-/* Section 01: Gallery Triptych (Unobstructed Artwork + Clean White Caption) */
+/* Section 01: Merged 3-Day Triptych (Artwork + Clear "讲什么" + "直接收获") */
 .triptych{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.plate{background:var(--ed-white);border:1px solid var(--ed-line);border-radius:20px;overflow:hidden;box-shadow:var(--ed-shadow);display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+.plate{background:var(--ed-white);border:1px solid var(--ed-line);border-radius:22px;overflow:hidden;box-shadow:var(--ed-shadow);display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
 .plate:hover{transform:translateY(-3px);box-shadow:var(--ed-shadow-lg)}
-.plate-art{aspect-ratio:16/8.6;overflow:hidden;background:var(--ed-paper2);position:relative}
+.plate-art{aspect-ratio:16/8.2;overflow:hidden;background:var(--ed-paper2)}
 .plate-art img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
 .plate:hover .plate-art img{transform:scale(1.03)}
-.plate-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.plate-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
 .plate-meta{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.plate-step{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--ed-terra)}
-.plate-diff{font-size:11px;font-weight:600;color:var(--ed-muted);background:var(--ed-paper);padding:2px 8px;border-radius:999px}
-.plate-body h3{font-size:19px;font-weight:700;line-height:1.3;color:var(--ed-ink)}
-.plate-body p{font-size:13.4px;color:var(--ed-body);line-height:1.65}
-.plate-gain{margin-top:auto;padding-top:12px;border-top:1px solid var(--ed-line);font-size:12px;font-weight:600;color:var(--ed-sage);display:flex;align-items:center;gap:6px}
-.plate-gain:before{content:"✓";font-weight:900}
+.plate-step{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--ed-terra)}
+.plate-diff{font-size:11px;font-weight:600;color:var(--ed-muted);background:var(--ed-paper);padding:2px 9px;border-radius:999px}
+.plate-body h3{font-size:20px;font-weight:700;line-height:1.3;color:var(--ed-ink)}
 
-/* Section 02: Asymmetric Gallery Bento for 5 Deliverables (2 Wide Split + 3 Compact) */
+/* Clean Scannable Syllabus Points inside Each Day Card */
+.day-pts{list-style:none;display:grid;gap:9px;margin:2px 0 4px}
+.day-pts li{font-size:13px;color:var(--ed-body);line-height:1.58;padding-left:14px;position:relative}
+.day-pts li:before{content:"";position:absolute;left:0;top:.68em;width:5px;height:5px;border-radius:50%;background:var(--ed-terra)}
+.day-pts li b{color:var(--ed-ink);font-weight:700}
+
+/* Highlighted Takeaway Footer inside Each Day Card */
+.plate-gain{margin-top:auto;padding:12px 14px;border-radius:12px;background:var(--ed-sage-soft);display:flex;flex-direction:column;gap:3px}
+.plate-gain small{font-size:10.5px;font-weight:800;letter-spacing:.08em;color:var(--ed-sage)}
+.plate-gain strong{font-size:12.8px;font-weight:700;color:#1B4A3D;line-height:1.45}
+
+/* Section 02: Asymmetric Gallery for 5 Deliverables (White Band) */
 .deliv-top{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-bottom:20px}
-.h-card{background:var(--ed-white);border:1px solid var(--ed-line);border-radius:20px;overflow:hidden;box-shadow:var(--ed-shadow);display:grid;grid-template-columns:44% 56%;transition:transform .25s ease}
-.h-card:hover{transform:translateY(-2px);box-shadow:var(--ed-shadow-lg)}
+.h-card{background:var(--ed-paper);border:1px solid var(--ed-line);border-radius:20px;overflow:hidden;display:grid;grid-template-columns:44% 56%;transition:transform .25s ease,box-shadow .25s ease}
+.h-card:hover{transform:translateY(-2px);box-shadow:var(--ed-shadow)}
 .h-art{position:relative;overflow:hidden;background:var(--ed-paper2);min-height:184px}
 .h-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .h-body{padding:20px 22px;display:flex;flex-direction:column;gap:8px}
@@ -108,12 +115,12 @@ img{display:block;max-width:100%}
 .h-body h3{font-size:18px;font-weight:700;line-height:1.3;color:var(--ed-ink)}
 .h-body p{font-size:13px;color:var(--ed-body);line-height:1.6}
 .flow-line{margin-top:auto;padding-top:10px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:11.5px;font-weight:600;color:var(--ed-ink)}
-.flow-line span{background:var(--ed-paper);padding:3px 9px;border-radius:6px}
+.flow-line span{background:var(--ed-white);border:1px solid var(--ed-line);padding:3px 9px;border-radius:6px}
 .flow-line i{font-style:normal;color:var(--ed-terra);font-weight:800}
 
 .deliv-bot{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.v-card{background:var(--ed-white);border:1px solid var(--ed-line);border-radius:20px;overflow:hidden;box-shadow:var(--ed-shadow);display:flex;flex-direction:column;transition:transform .25s ease}
-.v-card:hover{transform:translateY(-2px);box-shadow:var(--ed-shadow-lg)}
+.v-card{background:var(--ed-paper);border:1px solid var(--ed-line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+.v-card:hover{transform:translateY(-2px);box-shadow:var(--ed-shadow)}
 .v-art{aspect-ratio:16/7.6;overflow:hidden;background:var(--ed-paper2)}
 .v-art img{width:100%;height:100%;object-fit:cover}
 .v-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:7px;flex:1}
@@ -121,58 +128,9 @@ img{display:block;max-width:100%}
 .v-body h3{font-size:16.5px;font-weight:700;color:var(--ed-ink)}
 .v-body p{font-size:12.8px;color:var(--ed-body);line-height:1.6}
 .v-tags{margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;gap:6px}
-.v-tags span{font-size:11px;font-weight:600;color:var(--ed-body);background:var(--ed-paper);padding:2px 9px;border-radius:6px}
+.v-tags span{font-size:11px;font-weight:600;color:var(--ed-body);background:var(--ed-white);border:1px solid var(--ed-line);padding:2px 9px;border-radius:6px}
 
-/* Section 03: Deep Obsidian Theater — "讲什么 ↔ 带走什么" Split Syllabus (Pure CSS Tabs) */
-.theater{background:var(--ed-dark);color:#F3F2EE;padding:84px 0;position:relative}
-.theater .label{color:#E48B6B}
-.theater .label:before{background:#E48B6B}
-.theater .sec-head h2{color:#FFFFFF}
-.theater .sec-head .aside{color:rgba(255,255,255,.58)}
-
-.tab-r{position:absolute;opacity:0;pointer-events:none}
-.th-tabs{display:inline-flex;background:rgba(255,255,255,.07);border:1px solid var(--ed-line-dark);padding:4px;border-radius:999px;gap:4px;margin-bottom:26px;flex-wrap:wrap}
-.th-tabs label{cursor:pointer;font-size:13px;font-weight:600;color:rgba(255,255,255,.68);padding:8px 20px;border-radius:999px;transition:.2s;user-select:none}
-.th-tabs label:hover{color:#fff}
-
-#ed-d1:checked ~ .th-tabs label[for="ed-d1"],
-#ed-d2:checked ~ .th-tabs label[for="ed-d2"],
-#ed-d3:checked ~ .th-tabs label[for="ed-d3"],
-#ed-all:checked ~ .th-tabs label[for="ed-all"]{
-  background:var(--ed-paper);
-  color:var(--ed-ink);
-}
-
-.th-pane{display:none;background:var(--ed-dark2);border:1px solid var(--ed-line-dark);border-radius:24px;padding:30px;margin-bottom:18px}
-#ed-d1:checked ~ .th-panes .p-d1,
-#ed-d2:checked ~ .th-panes .p-d2,
-#ed-d3:checked ~ .th-panes .p-d3,
-#ed-all:checked ~ .th-panes .th-pane{display:block}
-
-.th-split{display:grid;grid-template-columns:1.45fr .85fr;gap:28px;align-items:stretch}
-.th-day-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:18px;margin-bottom:20px;border-bottom:1px solid var(--ed-line-dark)}
-.th-day-head small{font-size:11.5px;font-weight:700;letter-spacing:.12em;color:#E48B6B;display:block}
-.th-day-head h3{font-size:24px;font-weight:700;color:#fff;margin-top:4px}
-.th-day-head span{font-size:12px;color:rgba(255,255,255,.65);border:1px solid var(--ed-line-dark);padding:4px 12px;border-radius:999px}
-
-.learn-list{display:grid;gap:14px}
-.learn-item{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.06)}
-.learn-no{font-size:13px;font-weight:800;color:#E48B6B;padding-top:2px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
-.learn-item h4{font-size:15.5px;font-weight:700;color:#fff;margin-bottom:3px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.learn-item h4 em{font-style:normal;font-size:10.5px;font-weight:700;color:#15171C;background:#9AD4C0;padding:1px 7px;border-radius:999px}
-.learn-item p{font-size:13px;color:rgba(255,255,255,.68);line-height:1.6}
-
-/* Right Contrast Takeaway Box (Warm Paper inside Dark Theater!) */
-.take-box{background:var(--ed-paper);color:var(--ed-ink);border-radius:18px;padding:24px;display:flex;flex-direction:column;justify-content:space-between}
-.take-box small{display:block;font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--ed-sage);margin-bottom:6px}
-.take-box h4{font-size:19px;font-weight:700;line-height:1.3;margin-bottom:16px}
-.take-ul{list-style:none;display:grid;gap:11px}
-.take-ul li{display:flex;gap:10px;align-items:flex-start;font-size:13.2px;color:var(--ed-body);line-height:1.55}
-.take-ul li b{color:var(--ed-ink);font-weight:700}
-.take-ul li:before{content:"✓";flex:none;width:20px;height:20px;border-radius:50%;background:var(--ed-sage-soft);color:var(--ed-sage);font-size:11px;font-weight:900;display:grid;place-items:center;margin-top:2px}
-.take-note{margin-top:18px;padding-top:14px;border-top:1px dashed var(--ed-line);font-size:12px;color:var(--ed-muted)}
-
-/* Section 04: Real Proof Sculpture (PPT Official Cases Only) */
+/* Section 03: Real Project Results (Paper Band) */
 .proof-grid{display:grid;grid-template-columns:1fr 1.12fr;gap:20px}
 .stat-card{background:var(--ed-white);border:1px solid var(--ed-line);border-radius:22px;padding:28px 30px;box-shadow:var(--ed-shadow);display:flex;flex-direction:column;gap:16px}
 .stat-card small{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--ed-terra)}
@@ -185,8 +143,7 @@ img{display:block;max-width:100%}
 .big-num span{display:block;font-size:11.5px;color:var(--ed-muted);margin-top:5px}
 .stat-card svg{width:100%;height:auto;margin-top:auto}
 
-/* Section 05: Audience Hairline Grid + Instructor Profile */
-.who-band{border-top:1px solid var(--ed-line);border-bottom:1px solid var(--ed-line);background:var(--ed-white)}
+/* Section 04: Audience & Instructor (White Band) */
 .who-cols{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ed-line)}
 .who-col{padding:26px 22px 26px 0;border-right:1px solid var(--ed-line)}
 .who-col:not(:first-child){padding-left:22px}
@@ -195,10 +152,10 @@ img{display:block;max-width:100%}
 .who-col h4{font-size:16px;font-weight:700;margin-bottom:6px;color:var(--ed-ink)}
 .who-col p{font-size:13px;color:var(--ed-body);line-height:1.6}
 
-.inst-wrap{margin-top:52px;padding-top:48px;border-top:1px solid var(--ed-line);display:grid;grid-template-columns:168px 1fr;gap:36px;align-items:center}
+.inst-wrap{margin-top:48px;padding-top:44px;border-top:1px solid var(--ed-line);display:grid;grid-template-columns:160px 1fr;gap:34px;align-items:center}
 .inst-seal{aspect-ratio:1;border-radius:24px;background:linear-gradient(155deg,#1D1F25 0%,#121318 100%);color:#F7F5F0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;position:relative;overflow:hidden}
 .inst-seal:after{content:"";position:absolute;right:-24px;bottom:-24px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(198,83,45,.45),transparent 70%)}
-.inst-seal strong{font-size:64px;font-weight:700;line-height:1}
+.inst-seal strong{font-size:60px;font-weight:700;line-height:1}
 .inst-seal span{font-size:10.5px;letter-spacing:.16em;color:rgba(247,245,240,.65)}
 .inst-body h3{font-size:28px;font-weight:700;color:var(--ed-ink)}
 .inst-body .handle{font-size:13.5px;font-weight:600;color:var(--ed-terra);margin:4px 0 12px}
@@ -206,15 +163,15 @@ img{display:block;max-width:100%}
 .inst-lines{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .inst-lines span{font-size:12.5px;color:var(--ed-ink);background:var(--ed-paper);padding:7px 12px;border-radius:8px}
 
-/* Section 06: Invitation-Style Closing Schedule */
-.closing{padding:72px 0 64px}
-.invite{background:var(--ed-dark);color:#F7F5F0;border-radius:28px;padding:48px 44px;position:relative;overflow:hidden;box-shadow:var(--ed-shadow-lg)}
+/* Section 05: Invitation-Style Closing Schedule */
+.closing{padding:68px 0 60px}
+.invite{background:var(--ed-dark);color:#F7F5F0;border-radius:28px;padding:44px 42px;position:relative;overflow:hidden;box-shadow:var(--ed-shadow-lg)}
 .invite:before{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(198,83,45,.22),transparent 70%);pointer-events:none}
-.invite-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid var(--ed-line-dark);margin-bottom:28px;position:relative;z-index:2}
-.invite-head h2{font-size:clamp(26px,3.6vw,38px);font-weight:700;margin-top:8px;color:#fff}
+.invite-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-bottom:26px;border-bottom:1px solid var(--ed-line-dark);margin-bottom:26px;position:relative;z-index:2}
+.invite-head h2{font-size:clamp(25px,3.4vw,36px);font-weight:700;margin-top:8px;color:#fff}
 .invite-head p{font-size:14px;color:rgba(255,255,255,.64);max-width:360px}
 
-.cal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:20px;position:relative;z-index:2}
+.cal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:18px;position:relative;z-index:2}
 .cal{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.11);border-radius:18px;padding:22px 22px 20px}
 .cal small{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;color:#E48B6B;margin-bottom:8px}
 .cal strong{display:block;font-size:23px;font-weight:700;color:#fff;letter-spacing:.01em}
@@ -225,29 +182,25 @@ img{display:block;max-width:100%}
 .if-box small{font-size:12px;color:rgba(255,255,255,.55)}
 .if-box strong{font-size:15.5px;font-weight:700;color:#fff}
 
-footer{padding:24px 0 36px;color:var(--ed-muted);font-size:12px}
+footer{padding:22px 0 34px;color:var(--ed-muted);font-size:12px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 /* Responsive */
 @media (max-width:960px){
   .mast-links{display:none}
-  .hero-grid,.triptych,.deliv-top,.deliv-bot,.th-split,.proof-grid,.cal-grid,.invite-foot{grid-template-columns:1fr}
+  .hero-grid,.triptych,.deliv-top,.deliv-bot,.proof-grid,.cal-grid,.invite-foot{grid-template-columns:1fr}
   .h-card{grid-template-columns:1fr}
   .h-art{min-height:165px}
   .who-cols{grid-template-columns:repeat(2,1fr)}
   .who-col{padding:20px 16px !important;border-right:0;border-bottom:1px solid var(--ed-line)}
   .inst-wrap{grid-template-columns:1fr;gap:20px}
-  .inst-seal{max-width:120px}
-  .sec{padding:54px 0}
-  .theater{padding:60px 0}
-  .invite{padding:32px 24px}
+  .inst-seal{max-width:116px}
+  .sec{padding:52px 0}
+  .invite{padding:30px 22px}
 }
 @media (max-width:540px){
   .wrap{padding:0 18px}
-  .hero{padding:40px 0 44px}
-  .th-pane{padding:20px 16px}
-  .th-tabs{width:100%}
-  .th-tabs label{flex:1;text-align:center;padding:8px 8px;font-size:12px}
+  .hero{padding:38px 0 42px}
   .who-cols,.big-trio{grid-template-columns:1fr}
   .if-box{flex-direction:column;align-items:flex-start;gap:4px}
 }
@@ -264,10 +217,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <span>AI 项目化 · 三日实战营<small> / 成都</small></span>
     </a>
     <div class="mast-links">
-      <a href="#triptych">三天主线</a>
+      <a href="#triptych">三天讲什么与收获</a>
       <a href="#deliverables">5 大交付项目</a>
-      <a href="#syllabus">讲什么与收获</a>
-      <a href="#proof">课件实测</a>
+      <a href="#proof">真实项目效果</a>
       <a href="#instructor">主讲人</a>
     </div>
     <a class="mast-pill" href="#schedule">2027 排期</a>
@@ -311,67 +263,91 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </header>
 
-<!-- 01: EDITORIAL TRIPTYCH (3-Day Core Line) -->
+<!-- 01: MERGED 3-DAY CORE (讲什么 + 当天直接收获 一眼看透，彻底不重复) -->
 <section class="sec" id="triptych">
   <div class="wrap">
     <div class="sec-head">
       <div class="sec-head-left">
-        <span class="label">01 · 三天核心主线</span>
-        <h2 class="serif">从用现成的，到改成你的，再到自己搭</h2>
+        <span class="label">01 · 三天讲什么，能收获什么</span>
+        <h2 class="serif">用现成的，改成你的，再按需求自己搭</h2>
       </div>
-      <p class="aside">我们给你的这些项目，你都可以自己去修改。先做到哪一步，就落到哪一步。</p>
+      <p class="aside">我们给你的这些项目，你都可以自己去修改。难度逐日递进，先做到哪步就落到哪步。</p>
     </div>
 
     <div class="triptych">
+      <!-- DAY 1 -->
       <article class="plate">
         <div class="plate-art"><img src="assets/day1-use.jpg" alt="第一天 带着用"></div>
         <div class="plate-body">
           <div class="plate-meta">
-            <span class="plate-step">DAY 01 · 用</span>
+            <span class="plate-step">DAY 01 · 带着用</span>
             <span class="plate-diff">难度 10–30 分</span>
           </div>
           <h3 class="serif">现成 Skill 项目给到大家，带着用</h3>
-          <p>先认识工具与四大组件，亲手体验 AI 控制电脑，再把 5 个打磨好的实战项目逐一装上跑通。</p>
-          <div class="plate-gain">当天装上 5 套现成项目直接跑起来</div>
+          <ul class="day-pts">
+            <li><b>统一底层架构</b>：大脑（大模型）+ 外壳 + 手册（Skill）+ 外部工具，工作流与模型解耦。</li>
+            <li><b>上手接管电脑</b>：体验口述让 AI 直接操作电脑，并打通飞书 CLI 与抖音 CLI。</li>
+            <li><b>5 大项目逐一试用</b>：信息源、长内容蒸馏、风格+知识库、AI 剪辑、资料变小程序现场跑通。</li>
+          </ul>
+          <div class="plate-gain">
+            <small>DAY 01 直接收获</small>
+            <strong>5 套完整项目包直接装进你电脑并跑通，当天走完一条 AI 剪辑与轻量小程序</strong>
+          </div>
         </div>
       </article>
 
+      <!-- DAY 2 -->
       <article class="plate">
         <div class="plate-art"><img src="assets/day2-modify.jpg" alt="第二天 改成你的"></div>
         <div class="plate-body">
           <div class="plate-meta">
-            <span class="plate-step">DAY 02 · 改</span>
+            <span class="plate-step">DAY 02 · 改成你的</span>
             <span class="plate-diff">难度 30–60 分</span>
           </div>
           <h3 class="serif">基于做好的流程，改成你的版本</h3>
-          <p>吃透 Skill 三层本质与五种造法，打通 CLI 外部工具，把长内容蒸馏与剪辑改成贴合你的专属流。</p>
-          <div class="plate-gain">掌握打造与魔改专属工作流的核心能力</div>
+          <ul class="day-pts">
+            <li><b>吃透 Skill 原理</b>：拆解项目三积木，掌握渐进加载、不稳定就拆小与分项目装配原则。</li>
+            <li><b>打造 Skill 五法</b>：手写读懂、Skill Creator、3–5 篇文案与 10 分钟销售录音反推、先做再固化与开源二开。</li>
+            <li><b>CLI 与双项目魔改</b>：万物皆可 CLI；现场把长内容蒸馏与剪辑（封面/包装/粗剪）改成你的风格。</li>
+          </ul>
+          <div class="plate-gain">
+            <small>DAY 02 直接收获</small>
+            <strong>彻底掌握打造与魔改 Skill 五法，把隐性经验做成工具、改出你的专属内容与剪辑流</strong>
+          </div>
         </div>
       </article>
 
+      <!-- DAY 3 -->
       <article class="plate">
         <div class="plate-art"><img src="assets/day3-build.jpg" alt="第三天 搭项目"></div>
         <div class="plate-body">
           <div class="plate-meta">
-            <span class="plate-step">DAY 03 · 造</span>
+            <span class="plate-step">DAY 03 · 搭项目</span>
             <span class="plate-diff">难度 60–90+ 分</span>
           </div>
           <h3 class="serif">按照你的需求，搭建自己的项目</h3>
-          <p>建好个人与团队知识库及 MCP，学透四步建项目实战方法，现场一对一拆解你的业务并跑通一环。</p>
-          <div class="plate-gain">跑通业务单点 + 会后出具个人定制方案</div>
+          <ul class="day-pts">
+            <li><b>知识库与团队 MCP</b>：先筛有无、按量选型（Skill / 飞书表 / RAG）、权限卡在飞书层，现场演示资料变 MCP。</li>
+            <li><b>四步从零建项目</b>：划清项目边界，全复盘抖音精准获客四步法，对比一键生成与单点打磨。</li>
+            <li><b>一对一业务拆解</b>：围绕 4 个核心问题梳理你的真实业务，现场动手先跑通最轻一环。</li>
+          </ul>
+          <div class="plate-gain">
+            <small>DAY 03 直接收获</small>
+            <strong>建好个人/团队知识库架构，现场跑通业务关键一环，会后出具一份个人定制方案</strong>
+          </div>
         </div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- 02: ASYMMETRIC GALLERY FOR 5 TURNKEY PROJECTS -->
-<section class="sec-sm" id="deliverables">
+<!-- 02: ASYMMETRIC GALLERY FOR 5 TURNKEY PROJECTS (White Band) -->
+<section class="sec white-band" id="deliverables">
   <div class="wrap">
     <div class="sec-head">
       <div class="sec-head-left">
         <span class="label">02 · 现场交付的 5 大项目</span>
-        <h2 class="serif">装上就能用，第二天再按你的思路改</h2>
+        <h2 class="serif">第一天装上就能用，第二天按你思路改</h2>
       </div>
       <p class="aside">覆盖信息输入、长文蒸馏、风格知识库、全流程 AI 剪辑与轻量小程序制作。</p>
     </div>
@@ -434,211 +410,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
-<!-- 03: DARK THEATER SYLLABUS ("讲什么 ↔ 带走什么" Direct Mapping from 3 PPTs) -->
-<section class="theater" id="syllabus">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="sec-head-left">
-        <span class="label">03 · 课程地图与收获对照</span>
-        <h2 class="serif">每天讲什么，当天就能带走什么</h2>
-      </div>
-      <p class="aside">按三天正式讲义大纲整理，左侧看教学模块，右侧看直接落地的收获清单。</p>
-    </div>
-
-    <input class="tab-r" type="radio" name="edtab" id="ed-d1" checked>
-    <input class="tab-r" type="radio" name="edtab" id="ed-d2">
-    <input class="tab-r" type="radio" name="edtab" id="ed-d3">
-    <input class="tab-r" type="radio" name="edtab" id="ed-all">
-
-    <div class="th-tabs">
-      <label for="ed-d1">Day 01 · 带着用</label>
-      <label for="ed-d2">Day 02 · 改成你的</label>
-      <label for="ed-d3">Day 03 · 搭项目</label>
-      <label for="ed-all">三天总览</label>
-    </div>
-
-    <div class="th-panes">
-      <!-- DAY 1 -->
-      <article class="th-pane p-d1">
-        <div class="th-day-head">
-          <div>
-            <small>DAY 01 · 用（难度 10–30 分）</small>
-            <h3 class="serif">把 AI 从聊天框，变成会干活的项目</h3>
-          </div>
-          <span>关键词：认识工具 · 接管电脑 · 跑通 5 大项目</span>
-        </div>
-        <div class="th-split">
-          <div class="learn-list">
-            <div class="learn-item">
-              <div class="learn-no">01</div>
-              <div>
-                <h4>三天设计思路与资产观</h4>
-                <p>看懂“用 → 改 → 造”进阶路径；理解为什么工具和模型会更替，不断打磨的本地系统才是资产。</p>
-              </div>
-            </div>
-            <div class="learn-item">
-              <div class="learn-no">02</div>
-              <div>
-                <h4>认识工具：大脑 + 外壳 + 手册 + 工具</h4>
-                <p>统一大模型、Agent 外壳、Skill 与 CLI/MCP 四大高频概念，掌握模型选型与权限分级原则。</p>
-              </div>
-            </div>
-            <div class="learn-item">
-              <div class="learn-no">03</div>
-              <div>
-                <h4>上手破冰：让 AI 直接控制电脑 <em>现场实操</em></h4>
-                <p>体验口述指挥 AI 操作电脑、扫描文件建立协作认知，并打通飞书 CLI 与抖音 CLI。</p>
-              </div>
-            </div>
-            <div class="learn-item">
-              <div class="learn-no">04</div>
-              <div>
-                <h4>五大成熟项目逐一安装试用 <em>现场实操</em></h4>
-                <p>逐个跑通信息源、长内容蒸馏、风格文案+知识库、AI 自动剪辑，以及把课件做成小程序。</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="take-box">
-            <div>
-              <small>DAY 01 TAKEAWAYS · 当天直接收获</small>
-              <h4 class="serif">装好基座，先让 AI 替你把活干起来</h4>
-              <ul class="take-ul">
-                <li><span><b>5 套完整项目包</b>直接装进你的本地电脑并跑通</span></li>
-                <li><span><b>飞书 CLI + 抖音 CLI</b> 接通，告别纯聊天框复制粘贴</span></li>
-                <li><span>亲手走通<b>一条完整 AI 口播剪辑与封面</b>流程</span></li>
-                <li><span>当天拥有<b>一个自己的轻量小程序</b>原型</span></li>
-              </ul>
-            </div>
-            <div class="take-note">本地资产与大模型解耦，后续随时可换任意模型与工具。</div>
-          </div>
-        </div>
-      </article>
-
-      <!-- DAY 2 -->
-      <article class="th-pane p-d2">
-        <div class="th-day-head">
-          <div>
-            <small>DAY 02 · 改（难度 30–60 分）</small>
-            <h3 class="serif">把通用工具，改成你的专属工作流</h3>
-          </div>
-          <span>关键词：吃透 Skill · 打造五法 · 两大项目魔改</span>
-        </div>
-        <div class="th-split">
-          <div class="learn-list">
-            <div class="learn-item">
-              <div class="learn-no">01</div>
-              <div>
-                <h4>为什么自己搭工作流 &amp; 解剖项目三积木</h4>
-                <p>看清自建工作流的自由度、性价比与全流程串联优势；现场打开真实项目，拆解 Skill、CLI/MCP 与插件。</p>
-              </div>
-            </div>
-            <div class="learn-item">
-              <div class="learn-no">02</div>
-              <div>
-                <h4>吃透 Skill 底层逻辑与避坑原则</h4>
-                <p>理解 Skill 三层本质、渐进式三层加载，掌握“不稳定就拆小”与“分项目装配、不堆全局”铁律。</p>
-              </div>
-            </div>
-            <div class="learn-item">
-              <div class="learn-no">03</div>
-              <div>
-                <h4>打造 Skill 的五种路径 <em>现场实操</em></h4>
-                <p>手写读懂、Skill Creator、材料反推（3–5 篇满意文案、10 分钟销售录音变销售手册与 Skill）、先做再固化与开源二开。</p>
-              </div>
-            </div>
-            <div class="learn-item">
-              <div class="learn-no">04</div>
-              <div>
-                <h4>万物皆可 CLI &amp; 双项目深度魔改 <em>现场实操</em></h4>
-                <p>理解命令行天生适配 Agent；逐项改造「长内容蒸馏」多平台风格，以及「视频剪辑」封面、包装与粗剪流程。</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="take-box">
-            <div>
-              <small>DAY 02 TAKEAWAYS · 当天直接收获</small>
-              <h4 class="serif">从借用样板，跃迁为亲手定制专属系统</h4>
-              <ul class="take-ul">
-                <li><span>彻底吃透 <b>Skill 五种打造法</b>，能把隐性经验封装成工具</span></li>
-                <li><span>练出<b>贴合你个人灵魂的文案 Skill</b> 与销售/业务经验手册</span></li>
-                <li><span>把<b>长内容蒸馏 &amp; 视频剪辑</b>改成符合你审美的专属版本</span></li>
-                <li><span>学会用<b>参考图学封面、参考片学包装</b>与最小 MVP 验证</span></li>
-              </ul>
-            </div>
-            <div class="take-note">不再买一堆孤立软件来回修补，拥有一条真正串起来的专属流。</div>
-          </div>
-        </div>
-      </article>
-
-      <!-- DAY 3 -->
-      <article class="th-pane p-d3">
-        <div class="th-day-head">
-          <div>
-            <small>DAY 03 · 造（难度 60–90+ 分）</small>
-            <h3 class="serif">从知识库搭建，到可运行的 AI 项目</h3>
-          </div>
-          <span>关键词：知识库与 MCP · 四步建项目 · 一对一业务拆解</span>
-        </div>
-        <div class="th-split">
-          <div class="learn-list">
-            <div class="learn-item">
-              <div class="learn-no">01</div>
-              <div>
-                <h4>知识库底层逻辑：先筛有无与按量选型</h4>
-                <p>只沉淀大模型没有的私有增量知识；少量写 Skill、中量用飞书多维表、上万条再上 RAG；以终为始标准化清洗，输入与调用分离。</p>
-              </div>
-            </div>
-            <div class="learn-item">
-              <div class="learn-no">02</div>
-              <div>
-                <h4>从个人 1.0 到团队协同与 MCP 共享 <em>现场演示</em></h4>
-                <p>用飞书分表把写入权卡在负责人、全员可读防写乱；现场演示「个人资料变 MCP」跨人跨 Agent 调用。</p>
-              </div>
-            </div>
-            <div class="learn-item">
-              <div class="learn-no">03</div>
-              <div>
-                <h4>从零搭建项目：边界诊断与四步实战复盘</h4>
-                <p>太小做 Skill、太大拆项目；全复盘抖音精准获客四步搭建法，并对比「资料变项目」一键生成与单点打磨两条路径。</p>
-              </div>
-            </div>
-            <div class="learn-item">
-              <div class="learn-no">04</div>
-              <div>
-                <h4>现场共创与一对一业务拆解 <em>一对一拆解</em></h4>
-                <p>围绕 4 个业务问题理清你的项目定位与边界，现场动手先跑通最轻的一环，会后为每位同学出具定制方案。</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="take-box">
-            <div>
-              <small>DAY 03 TAKEAWAYS · 当天直接收获</small>
-              <h4 class="serif">让资料可调用，让你的真实业务闭环</h4>
-              <ul class="take-ul">
-                <li><span>清晰的<b>个人 / 团队知识库架构</b>与飞书防乱权限方案</span></li>
-                <li><span>一套可复制的<b>四步建项目工程方法论</b>（蓝图→单点→串联）</span></li>
-                <li><span>围绕自身业务<b>现场跑通最关键或最轻的一环</b></span></li>
-                <li><span><b>会后专属定制方案</b>一份，回去照着持续迭代</span></li>
-              </ul>
-            </div>
-            <div class="take-note">先让每个单点 Skill 在真实数据里跑通，再串成能干活的项目。</div>
-          </div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- 04: REAL PROOF SCULPTURE (Official PPT Cases Only) -->
+<!-- 03: REAL PROJECT RESULTS (Renamed from 课件实测 -> 真实项目效果) -->
 <section class="sec" id="proof">
   <div class="wrap">
     <div class="sec-head">
       <div class="sec-head-left">
-        <span class="label">04 · 课件真实项目实测</span>
-        <h2 class="serif">拆解的不是概念，是跑通的一线真数据</h2>
+        <span class="label">03 · 真实项目效果</span>
+        <h2 class="serif">课上拆解的不是概念，是跑通的真案例</h2>
       </div>
       <p class="aside">全部来自真实业务项目复盘，现场逐页拆解背后的搭建思路与取舍。</p>
     </div>
@@ -656,7 +434,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       </div>
 
       <div class="stat-card">
-        <small>CASE 02 · DAY 3 抖音精准获客项目实测漏斗</small>
+        <small>CASE 02 · 第三天实战拆解：抖音精准获客项目</small>
         <h3 class="serif">四步从零搭建，首轮跑出 389 位精准客资</h3>
         <p>4 个关键词起步，对照 4 条正样本与人工标注反推规则，自动写入飞书并配齐个性化私信建议。</p>
         <svg viewBox="0 0 460 164" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="抖音精准获客四步实测转化漏斗">
@@ -681,12 +459,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
-<!-- 05: AUDIENCE & INSTRUCTOR (Editorial White Band) -->
-<section class="sec who-band" id="instructor">
+<!-- 04: AUDIENCE & INSTRUCTOR (White Band) -->
+<section class="sec white-band" id="instructor">
   <div class="wrap">
     <div class="sec-head">
       <div class="sec-head-left">
-        <span class="label">05 · 适合谁来</span>
+        <span class="label">04 · 适合谁来</span>
         <h2 class="serif">如果你是这四类人，这三天会很值</h2>
       </div>
     </div>
@@ -735,7 +513,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </section>
 
-<!-- 06: INVITATION-STYLE SCHEDULE AT THE BOTTOM -->
+<!-- 05: INVITATION-STYLE SCHEDULE AT THE BOTTOM -->
 <section class="closing" id="schedule">
   <div class="wrap">
     <div class="invite">
